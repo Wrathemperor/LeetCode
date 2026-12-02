@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/Wrathemperor/LeetCode/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/Wrathemperor/LeetCode/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/Wrathemperor/LeetCode/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/Wrathemperor/LeetCode/tree/master/0055-jump-game) |
 | [0074-search-a-2d-matrix](https://github.com/Wrathemperor/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Wrathemperor/LeetCode/tree/master/0075-sort-colors) |
 | [0079-word-search](https://github.com/Wrathemperor/LeetCode/tree/master/0079-word-search) |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Wrathemperor/LeetCode/tree/master/0022-generate-parentheses) |
 | [0045-jump-game-ii](https://github.com/Wrathemperor/LeetCode/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/Wrathemperor/LeetCode/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/Wrathemperor/LeetCode/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/Wrathemperor/LeetCode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Wrathemperor/LeetCode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Wrathemperor/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -229,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0045-jump-game-ii](https://github.com/Wrathemperor/LeetCode/tree/master/0045-jump-game-ii) |
+| [0055-jump-game](https://github.com/Wrathemperor/LeetCode/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Wrathemperor/LeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0455-assign-cookies](https://github.com/Wrathemperor/LeetCode/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/Wrathemperor/LeetCode/tree/master/0605-can-place-flowers) |
