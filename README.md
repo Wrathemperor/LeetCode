@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Wrathemperor/LeetCode/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Wrathemperor/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/Wrathemperor/LeetCode/tree/master/0022-generate-parentheses) |
+| [0079-word-search](https://github.com/Wrathemperor/LeetCode/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/Wrathemperor/LeetCode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Wrathemperor/LeetCode/tree/master/0242-valid-anagram) |
 | [0541-reverse-string-ii](https://github.com/Wrathemperor/LeetCode/tree/master/0541-reverse-string-ii) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Wrathemperor/LeetCode/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/Wrathemperor/LeetCode/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Wrathemperor/LeetCode/tree/master/0046-permutations) |
+| [0079-word-search](https://github.com/Wrathemperor/LeetCode/tree/master/0079-word-search) |
 | [0113-path-sum-ii](https://github.com/Wrathemperor/LeetCode/tree/master/0113-path-sum-ii) |
 | [0494-target-sum](https://github.com/Wrathemperor/LeetCode/tree/master/0494-target-sum) |
 ## Array
@@ -87,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Wrathemperor/LeetCode/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/Wrathemperor/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Wrathemperor/LeetCode/tree/master/0075-sort-colors) |
+| [0079-word-search](https://github.com/Wrathemperor/LeetCode/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/Wrathemperor/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Wrathemperor/LeetCode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Wrathemperor/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -273,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Wrathemperor/LeetCode/tree/master/0079-word-search) |
 | [0100-same-tree](https://github.com/Wrathemperor/LeetCode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Wrathemperor/LeetCode/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Wrathemperor/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
@@ -394,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/Wrathemperor/LeetCode/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/Wrathemperor/LeetCode/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/Wrathemperor/LeetCode/tree/master/0130-surrounded-regions) |
 ## Counting
 |  |
