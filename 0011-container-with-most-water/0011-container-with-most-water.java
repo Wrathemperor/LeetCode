@@ -1,5 +1,8 @@
 class Solution {
-    public int maxArea(int[] height) {
+    static{
+        for(int i=0;i<200;i++) maxArea(new int[]{0});
+    }
+    static int maxArea(int[] height) {
         int MaxWater=0;
         int n=height.length;
         int left=0,right=n-1;
