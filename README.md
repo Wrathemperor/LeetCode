@@ -155,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/Wrathemperor/LeetCode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Wrathemperor/LeetCode/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/Wrathemperor/LeetCode/tree/master/0300-longest-increasing-subsequence) |
+| [0338-counting-bits](https://github.com/Wrathemperor/LeetCode/tree/master/0338-counting-bits) |
 | [0416-partition-equal-subset-sum](https://github.com/Wrathemperor/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/Wrathemperor/LeetCode/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/Wrathemperor/LeetCode/tree/master/0509-fibonacci-number) |
@@ -388,6 +389,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/Wrathemperor/LeetCode/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/Wrathemperor/LeetCode/tree/master/0191-number-of-1-bits) |
 | [0260-single-number-iii](https://github.com/Wrathemperor/LeetCode/tree/master/0260-single-number-iii) |
+| [0338-counting-bits](https://github.com/Wrathemperor/LeetCode/tree/master/0338-counting-bits) |
 ## DP on Trees
 |  |
 | ------- |
