@@ -1,14 +1,22 @@
 class Solution {
     public int rob(int[] nums) {
-        int s[]=new int[nums.length+2];
+        if(nums==null || nums.length==0) return 0;
+        if(nums.length==1) return nums[0];
         int n=nums.length;
-        for(int i=n-1;i>=0;i--){
-            
-            s[i]=Math.max(nums[i]+s[i+2],s[i+1]);
-        }
-        
-        return s[0];
+        int [] dp=new int[n];
+        Arrays.fill(dp,-1);
+        return helper(nums,0,n,dp);
     }
 
- 
+    private int helper(int arr[],int i,int n,int[]dp){
+        if(i>=n)return 0;
+        if(dp[i]!=-1){
+            return dp[i];
+        }
+
+        int rob=arr[i]+helper(arr,i+2,n,dp);
+        int norob=helper(arr,i+1,n,dp);
+
+        return dp[i]=Math.max(rob,norob);
+    }
 }
