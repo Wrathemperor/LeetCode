@@ -10,17 +10,17 @@
 class Solution {
     public TreeNode lowestCommonAncestor(TreeNode root, TreeNode p, TreeNode q) {
         if(root==null) return null;
-
+        
         if(root==p || root==q) return root;
 
-        if(p.left==root || p.right==root) return p;
-        if(q.left==root || q.right==root) return q;
+        if(p.left==q || p.right==q) return p;
+        if(q.left==p || p.right==p) return q;
 
-        TreeNode left=lowestCommonAncestor(root.left,p,q);
-        TreeNode right=lowestCommonAncestor(root.right,p,q);
+        TreeNode left=lowestCommonAncestor(root.left,p,q),right=lowestCommonAncestor(root.right,p,q);
 
         if(left!=null && right!=null) return root;
-        else if(left==null) return right;
-        return left;
+        else if(left!=null) return left;
+        else return right;
+
     }
 }
