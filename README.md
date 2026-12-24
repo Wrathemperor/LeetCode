@@ -462,6 +462,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0177-nth-highest-salary](https://github.com/Wrathemperor/LeetCode/tree/master/0177-nth-highest-salary) |
+| [0196-delete-duplicate-emails](https://github.com/Wrathemperor/LeetCode/tree/master/0196-delete-duplicate-emails) |
 | [0620-not-boring-movies](https://github.com/Wrathemperor/LeetCode/tree/master/0620-not-boring-movies) |
 | [1075-project-employees-i](https://github.com/Wrathemperor/LeetCode/tree/master/1075-project-employees-i) |
 ## Enumeration
